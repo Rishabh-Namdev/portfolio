@@ -5,8 +5,8 @@
     <title> Rishabh Namdev's Portfolio</title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="">
-    <meta name="author" content="">
+    <meta name="description" content="Rishabh Namdev, AI/ML systems integration engineer: AI vision for industrial robots, perception for drones and mobile robots. Field Application Engineer at Apera AI, Detroit.">
+    <meta name="author" content="Rishabh Namdev">
 
     <!--<title>Agency - Start Bootstrap Theme</title>-->
 
@@ -40,8 +40,13 @@
       .cpp-skill { width: 75%; }
       .ros-skill { width: 80%; }
 
+      /* timeline entries without a company logo */
+      .journey-icon { font-size: 110px; color: #fed136; display: block; text-align: center; margin-top: 10px; }
+      .journey-date { color: #6c757d; font-style: italic; }
+      .github-link { margin-bottom: 30px; }
+
     </style>
-    
+
   </head>
 
   <body id="page-top">
@@ -56,6 +61,9 @@
         </button>
         <div class="collapse navbar-collapse" id="navbarResponsive">
           <ul class="navbar-nav text-uppercase ml-auto">
+            <li class="nav-item">
+              <a class="nav-link js-scroll-trigger" href="#journey">Experience</a>
+            </li>
             <li class="nav-item">
               <a class="nav-link js-scroll-trigger" href="#portfolio">Projects</a>
             </li>
@@ -73,10 +81,10 @@
     <!-- Header -->
     <header class="masthead">
       <div class="container">
-        <div class="intro-text">           
+        <div class="intro-text">
           <div class="intro-heading text-uppercase"style="background-color: rgba(26, 26, 26, 0.7); color:rgba(253, 201, 43, 1); border-radius:5px;">Rishabh Namdev</div>
           <div class="intro-lead-in">"Robotics and Computer Vision: Pioneering Solutions for Real-World Challenges"</div>
-          <a class="btn btn-primary btn-xl text-uppercase js-scroll-trigger" href="https://drive.google.com/file/d/1-rZr7r3vKK1trJEKIWeu9QPVdiRGKxT7/view?usp=drive_link">Resume</a>
+          <a class="btn btn-primary btn-xl text-uppercase js-scroll-trigger" href="#portfolio">View Projects</a>
         </div>
       </div>
     </header>
@@ -85,23 +93,24 @@
       <div class="container">
         <div class="row">
           <div class="col-md-4 about-me-photo">
-            <img src="img\about\1705996062674.jpeg" alt="Rishabh Namdev" class="img-responsive" style="width: 350px; height: auto;">
+            <img src="img/about/1705996062674.jpeg" alt="Rishabh Namdev" class="img-responsive" style="width: 350px; height: auto;">
             <h2>Rishabh Namdev</h2>
-            <p><strong>Profile:</strong> Robotic Engineer</p>
-            <p><strong>Email:</strong> rnamdev@umich.edu</p>
-            <p><strong>Phone:</strong> (703) 554-0737</p>
+            <p><strong>Profile:</strong> AI/ML Systems Integration Engineer</p>
+            <p><strong>Currently:</strong> Field Application Engineer at Apera AI</p>
+            <p><strong>Location:</strong> Detroit, Michigan</p>
+            <p><strong>Email:</strong> <a href="mailto:rnamdev@umich.edu">rnamdev@umich.edu</a></p>
           </div>
           <div class="col-md-8 about-me-text">
             <h2>About me</h2>
-            <p>I am Rishabh Namdev, currently pursuing a Master’s degree in Robotics Engineering from the University of Michigan-Dearborn. I hold a Bachelor’s degree in Mechanical Engineering, specializing in Mechatronics Engineering, from Medicaps University, Madhya Pradesh, India.</p>
-            <p>With a robust background in technical areas including computer vision, image processing, and machine learning for robotics, I possess extensive experience in path planning, autonomous robotics, optimization techniques, multi-robot systems, and drone technology. My proficiency spans across multiple programming languages such as Python, C, and C++, and I am well-versed with MATLAB. I have hands-on experience with various frameworks and libraries related to computer vision and machine learning, including TensorFlow, PyTorch, Scikit-learn, ROS, and OpenCV.</p>
-            <p>I have a track record of publishing impactful research, having presented and won the Best Presentation Award at the AIP Conference for my work on the design and fabrication of a side-mounted flapping wing mechanism in 2021. I also co-founded Indore Innovation Hub Pvt. Ltd., a robotics startup, where I led a team to develop innovative solutions in the field of robotics and secured significant government funding for our projects. Additionally, I founded and led a successful robotics team, demonstrating my leadership and management skills.</p>
-            <p>I am passionate about advancing the field of robotics through innovative solutions and dedicated research, and I continuously seek opportunities to expand my knowledge and contribute to cutting-edge projects.</p>
+            <p>I am Rishabh Namdev, an AI/ML systems integration engineer working where AI vision meets real robots. I am currently a Field Application Engineer at Apera AI in Detroit, where I integrate AI-powered 3D vision with industrial robots for bin picking at automotive OEM and Tier-1 manufacturers, from stereo camera setup and hand-eye calibration to commissioning and production troubleshooting.</p>
+            <p>I hold a Master of Science in Robotics Engineering from the University of Michigan-Dearborn (GPA 3.81/4.0, December 2024) and a Bachelor's degree in Mechanical Engineering, specializing in Mechatronics, from Medi-Caps University, India. After my master's, I worked as a research assistant at UMich-Dearborn on drone perception and real-time edge AI with NVIDIA Jetson and TensorRT.</p>
+            <p>My experience spans computer vision, deep learning, sensor fusion, path planning, embedded AI, and integrating robots from FANUC, ABB, KUKA, Yaskawa, Comau and Universal Robots. I work mainly in Python and C++ with PyTorch, OpenCV and ROS.</p>
+            <p>I won the Best Presentation Award at the AIP Conference in 2021 for my work on a side-mounted crank flapping-wing robot. I also co-founded Indore Innovation Hub Pvt. Ltd., a robotics startup that set up 50+ school robotics labs and built survey drones, and I led Team Xenon to 30+ national and international robotics competition wins.</p>
           </div>
         </div>
       </div>
     </section>
-  
+
     <!-- Journey Section -->
     <section id="journey" class="bg-light">
       <div class="container">
@@ -111,13 +120,103 @@
             <h3 class="section-subheading text-muted">My professional experiences and learning path.</h3>
           </div>
         </div>
+        <!-- Apera AI -->
+        <div class="row">
+          <div class="col-md-4">
+            <i class="fas fa-robot journey-icon" aria-hidden="true"></i>
+          </div>
+          <div class="col-md-8">
+            <h4 class="text-uppercase">Apera AI (Nov 2025 - Present)</h4>
+            <h5>Detroit, Michigan</h5>
+            <p><strong>Role:</strong> Field Application Engineer</p>
+            <ul>
+              <li>Lead integration of AI-powered 3D vision with industrial robots for bin picking across 4 automotive OEM and Tier-1 accounts.</li>
+              <li>Commissioned 10+ vision-guided robotic systems, covering industrial stereo camera configuration, hand-eye calibration, robot controller integration and customer acceptance testing.</li>
+              <li>Integrated AI-powered vision software with FANUC, ABB, KUKA, Yaskawa, Comau and Universal Robots controllers over TCP/IP, optimizing pick strategy and cycle time.</li>
+              <li>Trained part detection and 6D pose estimation models for automotive metal and plastic components using Python, Blender synthetic data and stereo point clouds.</li>
+              <li>Diagnose picking failures in production through on-site root-cause analysis and model retraining; train operators and technicians and write technical documentation.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- UMich Research Assistant -->
+        <div class="row" style="margin-top: 50px;">
+          <div class="col-md-4">
+            <i class="fas fa-university journey-icon" aria-hidden="true"></i>
+          </div>
+          <div class="col-md-8">
+            <h4 class="text-uppercase">University of Michigan-Dearborn (Jan 2025 - Sep 2025)</h4>
+            <h5>Dearborn, Michigan</h5>
+            <p><strong>Role:</strong> Volunteer Research Assistant</p>
+            <ul>
+              <li>Built an end-to-end ML pipeline for drone perception (data collection, labeling, preprocessing, YOLOv8 Nano training), achieving 98% distance estimation accuracy up to 20 m and 95% speed and angle estimation accuracy.</li>
+              <li>Developed computer vision methods for speed, angle and distance measurement, with LED signal modulation and demodulation using rolling-shutter effects for communication and localization.</li>
+              <li>Optimized deep learning models in Python and C++ for NVIDIA Jetson using TensorRT INT8 quantization: 4x model compression with under 2% accuracy loss and real-time 45 FPS inference.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Education -->
+        <div class="row" style="margin-top: 50px;">
+          <div class="col-md-4">
+            <i class="fas fa-graduation-cap journey-icon" aria-hidden="true"></i>
+          </div>
+          <div class="col-md-8">
+            <h4 class="text-uppercase">Education</h4>
+            <p><strong>M.S., Robotics Engineering</strong>, University of Michigan-Dearborn <span class="journey-date">(Jan 2023 - Dec 2024)</span><br>GPA: 3.81 / 4.0</p>
+            <p><strong>B.Tech, Mechanical Engineering (Mechatronics)</strong>, Medi-Caps University, India <span class="journey-date">(Jul 2017 - May 2021)</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Indore Innovation Hub Section -->
+    <section id="indore-innovation-hub" class="bg-light">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4">
+            <img loading="lazy" src="experience/Indore innovation hub pvt ltd/Screenshot_2024-06-04_014938-removebg-preview.png" alt="Company Logo" style="width: 300px; height: auto;">
+          </div>
+          <div class="col-md-8">
+            <h4 class="text-uppercase">Indore Innovation Hub Pvt Ltd</h4>
+            <h5>India (Aug 2020 - Dec 2022) &middot; <a href="https://indoreinnovationhub.com/" target="_blank" rel="noopener">Visit Company Website</a></h5>
+            <p><strong>Role:</strong> Co-founder and Robotics Perception Engineer</p>
+            <ul>
+              <li>Prototyped and integrated autonomous drones, AGVs, mobile robots and robotic pick-and-place systems.</li>
+              <li>Built ROS-based sensor fusion pipelines integrating LiDAR and camera data at 30 Hz.</li>
+              <li>Designed a LiDAR-camera industrial inspection system with an EfficientNet-based PyTorch model, achieving 98% defect detection accuracy.</li>
+              <li>Developed real-time computer vision models with Feature Pyramid Networks, improving generalization by 15% through transfer learning and synthetic data augmentation.</li>
+            </ul>
+            <p><strong>Overview:</strong> Indore Innovation Hub Pvt. Ltd. was founded with the primary goal of educating the younger generation about the field of robotics. To achieve this, we partnered with the government to set up robotics labs in schools and colleges in our state and neighboring regions. These labs provided students with hands-on experience and practical knowledge, fostering a deep interest in robotics and technology.</p>
+              <p>After successfully streamlining the lab setup process, we expanded our focus to developing advanced drone technology. We initially built drones for conducting surveys of chimneys and power plants, providing efficient and accurate data collection solutions. Subsequently, we leveraged our expertise to create drones for agricultural applications, offering innovative solutions for precision farming and crop monitoring. Through these initiatives, Indore Innovation Hub has contributed significantly to technological advancements and education in the region.</p>
+          </div>
+        </div>
+        <!-- Projects -->
+        <div class="row" style="margin-top: 20px;">
+          <div class="col-md-6 text-center">
+            <img loading="lazy" src="experience/Indore innovation hub pvt ltd/lab.png" alt="Robotics Labs Setup" style="width: 50%; height: auto;">
+            <h6>Robotics Labs Setup in Schools and Colleges</h6>
+            <p>We set up 50+ robotics labs in schools and colleges and trained 200+ teachers and students, giving them hands-on experience in robotics and STEM education.</p>
+          </div>
+          <div class="col-md-6 text-center">
+            <img loading="lazy" src="experience/Indore innovation hub pvt ltd/drones-03-00034-g0A2-550-removebg-preview.png" alt="Drone Surveys" style="width: 65%; height: auto;">
+            <h6>Drones for Surveys</h6>
+            <p>We developed drones for conducting surveys, primarily focusing on chimneys, pipelines, and agricultural surveys, bringing innovative solutions to these industries.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Internship Section -->
+    <section id="internship" class="bg-light">
+      <div class="container">
         <!-- Internship 2020 -->
         <div class="row">
           <div class="col-md-4">
-            <img src="img/logos/f_logo__1_-removebg-preview-e1683836513333.png" alt="Company Logo" style="width: 250px; height: auto;">
+            <img loading="lazy" src="img/logos/f_logo__1_-removebg-preview-e1683836513333.png" alt="Company Logo" style="width: 250px; height: auto;">
           </div>
           <div class="col-md-8">
-            <h4 class="text-uppercase">Internship (January 2020 - July 2020)</h4>
+            <h4 class="text-uppercase">Internship (January 2020 - June 2020)</h4>
             <h5><a href="https://dtownrobotics.com/" target="_blank">D-Town Robotics Pvt. Ltd.</a></h5>
             <p><strong>Role:</strong> Robotics Perception Engineer Intern.</p>
             <p><strong>What I learned:</strong>
@@ -128,48 +227,17 @@
         <!-- Robots Worked On -->
         <div class="row" style="margin-top: 20px;">
           <div class="col-md-6 text-center">
-            <img src="experience\internship\pratham-2-removebg-preview.png" alt="DTR RH1NO" style="width: 90%; height: auto;">
+            <img loading="lazy" src="experience/internship/pratham-2-removebg-preview.png" alt="DTR RH1NO" style="width: 90%; height: auto;">
             <h6>DTR RH1NO</h6>
           </div>
           <div class="col-md-6 text-center">
-            <img src="experience\internship\Screenshot_2024-06-03_183256-removebg-preview.png" alt="TUFF D-AGRO" style="width: 60%; height: auto;">
+            <img loading="lazy" src="experience/internship/Screenshot_2024-06-03_183256-removebg-preview.png" alt="TUFF D-AGRO" style="width: 60%; height: auto;">
             <h6>TUFF D-AGRO</h6>
           </div>
         </div>
       </div>
     </section>
 
-
-    <!-- Indore Innovation Hub Section -->
-    <section id="indore-innovation-hub" class="bg-light">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-4">
-            <img src="experience\Indore innovation hub pvt ltd\Screenshot_2024-06-04_014938-removebg-preview.png" alt="Company Logo" style="width: 300px; height: auto;">
-          </div>
-          <div class="col-md-8">
-            <h4 class="text-uppercase">Indore Innovation Hub Pvt Ltd</h4>
-            <!-- <h5><a href="https://indoreinnovationhub.com/" target="_blank">Visit Company Website</a></h5> -->
-            <p><strong>Role:</strong> CoFounder and Robotics CV-ML Engineer</p>
-            <p><strong>Overview:</strong> Indore Innovation Hub Pvt. Ltd. was founded with the primary goal of educating the younger generation about the field of robotics. To achieve this, we partnered with the government to set up robotics labs in schools and colleges in our state and neighboring regions. These labs provided students with hands-on experience and practical knowledge, fostering a deep interest in robotics and technology.</p>
-              <p>After successfully streamlining the lab setup process, we expanded our focus to developing advanced drone technology. We initially built drones for conducting surveys of chimneys and power plants, providing efficient and accurate data collection solutions. Subsequently, we leveraged our expertise to create drones for agricultural applications, offering innovative solutions for precision farming and crop monitoring. Through these initiatives, Indore Innovation Hub has contributed significantly to technological advancements and education in the region.</p>
-          </div>
-        </div>
-        <!-- Projects -->
-        <div class="row" style="margin-top: 20px;">
-          <div class="col-md-6 text-center">
-            <img src="experience\Indore innovation hub pvt ltd\lab.png" alt="Robotics Labs Setup" style="width: 50%; height: auto;">
-            <h6>Robotics Labs Setup in Schools and Colleges</h6>
-            <p>We set up state-of-the-art robotics labs in various schools and colleges, providing students with hands-on experience in robotics and STEM education.</p>
-          </div>
-          <div class="col-md-6 text-center">
-            <img src="experience\Indore innovation hub pvt ltd\drones-03-00034-g0A2-550-removebg-preview.png" alt="Drone Surveys" style="width: 65%; height: auto;">
-            <h6>Drones for Surveys</h6>
-            <p>We developed drones for conducting surveys, primarily focusing on chimneys, pipelines, and agricultural surveys, bringing innovative solutions to these industries.</p>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <!-- Portfolio Grid -->
     <section class="bg-light" id="portfolio">
@@ -188,7 +256,7 @@
                   <i class="fas fa-plus fa-3x"></i>
                 </div>
               </div>
-              <img class="img-fluid" src="img\portfolio\Visually Impaired Navigation Assistance\VisuallyImpairedNavigationAssistance_TowardsaMoreAccessibleWorld-ezgif.com-video-to-gif-converter.gif" alt="" style="width: 100%; height: 200px; object-fit: cover;">
+              <img loading="lazy" class="img-fluid" src="img/portfolio/Visually Impaired Navigation Assistance/VisuallyImpairedNavigationAssistance_TowardsaMoreAccessibleWorld-ezgif.com-video-to-gif-converter.gif" alt="" style="width: 100%; height: 200px; object-fit: cover;">
             </a>
             <div class="portfolio-caption">
               <h4>Visually Impaired Navigation Assistance</h4>
@@ -203,7 +271,7 @@
                   <i class="fas fa-plus fa-3x"></i>
                 </div>
               </div>
-              <img class="img-fluid" src="img\portfolio\sementic segma=entation for off-road vehucle\rc_car_djicam2_mobilenetv3_60epochs-ezgif.com-video-to-gif-converter.gif" alt="" style="width: 100%; height: 200px; object-fit: cover;">
+              <img loading="lazy" class="img-fluid" src="img/portfolio/sementic segma=entation for off-road vehucle/rc_car_djicam2_mobilenetv3_60epochs-ezgif.com-video-to-gif-converter.gif" alt="" style="width: 100%; height: 200px; object-fit: cover;">
             </a>
             <div class="portfolio-caption">
               <h4>Semantic Segmentation for Off Road Vehicle</h4>
@@ -218,7 +286,7 @@
                   <i class="fas fa-plus fa-3x"></i>
                 </div>
               </div>
-              <img class="img-fluid" src="img\portfolio\body pose estimation\Application2-ezgif.com-video-to-gif-converter (1).gif" alt="" style="width: 100%; height: 200px; object-fit: cover;">
+              <img loading="lazy" class="img-fluid" src="img/portfolio/body pose estimation/Application2-ezgif.com-video-to-gif-converter (1).gif" alt="" style="width: 100%; height: 200px; object-fit: cover;">
             </a>
             <div class="portfolio-caption">
               <h4>Body Pose Estimation</h4>
@@ -233,7 +301,7 @@
                   <i class="fas fa-plus fa-3x"></i>
                 </div>
               </div>
-              <img class="img-fluid" src="img\portfolio\Adaptive\Proj2-ezgif.com-video-to-gif-converter (1).gif" alt="" style="width: 100%; height: 200px; object-fit: cover;">
+              <img loading="lazy" class="img-fluid" src="img/portfolio/Adaptive/image.png" alt="" style="width: 100%; height: 200px; object-fit: cover;">
             </a>
             <div class="portfolio-caption">
               <h4>Adaptive Robotic System for Warehouse Floor Obstacle Identification</h4>
@@ -248,11 +316,25 @@
                   <i class="fas fa-plus fa-3x"></i>
                 </div>
               </div>
-              <img class="img-fluid" src="img\portfolio\Path Master Buttler RRT Lidar Integration\Media1-ezgif.com-video-to-gif-converter.gif" alt="" style="width: 100%; height: 200px; object-fit: cover;">
+              <img loading="lazy" class="img-fluid" src="img/portfolio/Path Master Buttler RRT Lidar Integration/image.png" alt="" style="width: 100%; height: 200px; object-fit: cover;">
             </a>
             <div class="portfolio-caption">
               <h4>Path Master-Butler-RRT-LiDAR-Integration</h4>
               <!-- <p class="text-muted">Project details and technologies used.</p> -->
+            </div>
+          </div>
+
+          <div class="col-md-4 col-sm-6 portfolio-item">
+            <a class="portfolio-link" data-toggle="modal" href="#employeeMonitoring">
+              <div class="portfolio-hover">
+                <div class="portfolio-hover-content">
+                  <i class="fas fa-plus fa-3x"></i>
+                </div>
+              </div>
+              <img loading="lazy" class="img-fluid" src="img/portfolio/employee-monitoring.svg" alt="" style="width: 100%; height: 200px; object-fit: cover;">
+            </a>
+            <div class="portfolio-caption">
+              <h4>AI-Powered Employee Monitoring System</h4>
             </div>
           </div>
         </div>
@@ -276,16 +358,16 @@
             <p><strong>Description:</strong> This paper presents the design and fabrication process of a side-mounted crank flapping wing robot, also known as an ornithopter. The research focuses on the mechanical design, aerodynamic performance, and control mechanisms of the ornithopter. The results demonstrate the potential applications of such robots in various fields, including surveillance, environmental monitoring, and recreational activities.</p>
           </div>
           <div class="col-md-6 text-center">
-            <iframe width="100%" height="315" src="https://www.youtube.com/embed/Q6PurjvhpFU" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            <iframe loading="lazy" title="Project video" width="100%" height="315" src="https://www.youtube.com/embed/Q6PurjvhpFU" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
           </div>
         </div>
         <div class="row" style="margin-top: 20px;">
           <div class="col-md-6 text-center">
-            <img src="experience\research paper\Untitledvideo-MadewithClipchamp2-ezgif.com-video-to-gif-converter.gif" alt="Ornithopter Image 1" style="width: 100%; height: auto;">
+            <img loading="lazy" src="experience/research paper/Untitledvideo-MadewithClipchamp2-ezgif.com-video-to-gif-converter.gif" alt="Ornithopter Image 1" style="width: 100%; height: auto;">
             <h6>Ornithopter Image 1</h6>
           </div>
           <div class="col-md-6 text-center">
-            <img src="experience\research paper\ezgif.com-animated-gif-maker.gif" alt="Ornithopter Image 2" style="width: 100%; height: auto;">
+            <img loading="lazy" src="experience/research paper/ezgif.com-animated-gif-maker.gif" alt="Ornithopter Image 2" style="width: 100%; height: auto;">
             <h6>Ornithopter Image 2</h6>
           </div>
         </div>
@@ -299,43 +381,43 @@
         <div class="row">
           <div class="col-md-8">
             <h2 class="text-uppercase">Team Xenon</h2>
-            <h3 class="section-subheading text-muted">National and International Robotics Competitions</h3>
+            <h3 class="section-subheading text-muted">National and International Robotics Competitions: led the team to 30+ wins</h3>
             <p><strong>Description:</strong> Team Xenon is a renowned robotics team known for its participation in a wide array of national and international competitions across India and neighboring countries. Our team excels in events such as Robowar in every weight category, drone racing and endurance, line follower, pick and place robots, RoboRace, maze solver, and Robo Soccer. We have garnered numerous awards and accolades for our innovative robotic solutions, showcasing our expertise and dedication in the field of robotics.</p>
 
               <p>Our significant achievements include winning six prestigious international competitions held at Nepal HydroCon, IIT Bombay Techfest, and TechnoXian in Delhi. These victories highlight our commitment to excellence and innovation. Through our participation in diverse competitions, we aim to inspire the next generation of robotics enthusiasts and contribute to the advancement of the field.</p>
             <div class="row" style="margin-top: 20px;">
               <div class="col-md-3 text-center">
-                <img src="experience\team xenon\1717538696017-ezgif.com-video-to-gif-converter.gif" alt="Robot 1" style="width: 100%; height: auto;">
+                <img loading="lazy" src="experience/team xenon/1717538696017-ezgif.com-video-to-gif-converter.gif" alt="Robot 1" style="width: 100%; height: auto;">
                 <h6>Maharana 120lbs</h6>
               </div>
               <div class="col-md-3 text-center">
-                <img src="experience\team xenon\1717539168450-ezgif.com-video-to-gif-converter.gif" alt="Robot 2" style="width: 100%; height: auto;">
+                <img loading="lazy" src="experience/team xenon/1717539168450-ezgif.com-video-to-gif-converter.gif" alt="Robot 2" style="width: 100%; height: auto;">
                 <h6>Ranasanga 60lbs</h6>
               </div>
               <div class="col-md-3 text-center">
-                <img src="experience\team xenon\WhatsApp Image 2024-06-04 at 17.13.27_fbd84d2e.jpg" alt="Robot 3" style="width: 100%; height: auto;">
+                <img loading="lazy" src="experience/team xenon/WhatsApp Image 2024-06-04 at 17.13.27_fbd84d2e.jpg" alt="Robot 3" style="width: 100%; height: auto;">
                 <h6>Drone</h6>
               </div>
               <div class="col-md-3 text-center">
-                <img src="experience\team xenon\image.png" alt="Robot 4" style="width: 100%; height: auto;">
+                <img loading="lazy" src="experience/team xenon/image.png" alt="Robot 4" style="width: 100%; height: auto;">
                 <h6>Modular Robot</h6>
               </div>
-              
-              
+
+
             </div>
           </div>
           <div class="col-md-4">
-            <img src="experience\team xenon\channels4_profile-removebg-preview.png" alt="Team Xenon Logo" style="width: 40%; height: auto;">
-            <iframe width="100%" height="315" src="https://www.youtube.com/embed/PuAHzLKzJmY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            <img loading="lazy" src="experience/team xenon/channels4_profile-removebg-preview.png" alt="Team Xenon Logo" style="width: 40%; height: auto;">
+            <iframe loading="lazy" title="Project video" width="100%" height="315" src="https://www.youtube.com/embed/PuAHzLKzJmY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
             <h6>Robot Competition Video 1</h6>
-            <iframe width="100%" height="315" src="https://www.youtube.com/embed/8xC4rIoTcmE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            <iframe loading="lazy" title="Project video" width="100%" height="315" src="https://www.youtube.com/embed/8xC4rIoTcmE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
             <h6>Robot Competition Video 2</h6>
           </div>
         </div>
       </div>
     </section>
-    
-    
+
+
 
 
 
@@ -350,23 +432,37 @@
         </div>
         <div class="row" style="margin-top: 20px;">
           <div class="col-md-6">
-            <h4 class="text-uppercase">Robotics Engineer</h4>
+            <h4 class="text-uppercase">AI &amp; Computer Vision</h4>
             <ul class="list-unstyled">
-              <li><strong>Computer Vision:</strong> OpenCV, TensorFlow, Keras</li>
-              <li><strong>Machine Learning:</strong> Scikit-learn, PyTorch</li>
-              <li><strong>Motion Planning:</strong> RRT, PRM, Dijkstra's Algorithm</li>
-              <li><strong>Robot Operating System (ROS):</strong> ROS 1, ROS 2, Gazebo</li>
-              
-              <li><strong>Control Systems:</strong> PID, State Space Control</li>
-              <li><strong>Robotic Manipulation:</strong> Kinematics, Dynamics, Grasping</li>
+              <li><strong>Frameworks:</strong> PyTorch, TensorFlow, OpenCV, YOLO</li>
+              <li><strong>Tasks:</strong> Object Detection, Semantic Segmentation, 3D Vision, 6D Pose Estimation, Point Clouds</li>
+              <li><strong>Data:</strong> Synthetic Data (Blender), Labeling, Augmentation, Transfer Learning</li>
             </ul>
           </div>
           <div class="col-md-6">
-            <h4 class="text-uppercase">Mechatronics Engineering</h4>
+            <h4 class="text-uppercase">Robotics &amp; Controls</h4>
             <ul class="list-unstyled">
-              <li><strong>Mechanical Skills:</strong> CAD Design (SolidWorks, Onshape), Material Stress & Strength Analysis</li>
-              <li><strong>Electrical Skills:</strong> Circuit Design, PCB Layout, Microcontrollers (Arduino, Raspberry Pi)</li>
-              <li><strong>Manufacturing Skills:</strong> Laser Cutting, 3D Printing, CNC Machining, Soldering</li>
+              <li><strong>Industrial Robots:</strong> FANUC, ABB, KUKA, Yaskawa, Comau, Universal Robots</li>
+              <li><strong>Robot Operating System (ROS):</strong> ROS 1, ROS 2, MoveIt, Gazebo</li>
+              <li><strong>Perception &amp; Planning:</strong> SLAM, Sensor Fusion, Hand-Eye Calibration, RRT, PRM</li>
+              <li><strong>Control Systems:</strong> PID, PLC Fundamentals (Ladder Logic)</li>
+            </ul>
+          </div>
+        </div>
+        <div class="row" style="margin-top: 20px;">
+          <div class="col-md-6">
+            <h4 class="text-uppercase">Embedded &amp; Edge AI</h4>
+            <ul class="list-unstyled">
+              <li><strong>Platforms:</strong> NVIDIA Jetson, TensorRT, Raspberry Pi, Arduino</li>
+              <li><strong>Sensors:</strong> LiDAR, IMU, Ultrasonic Sensors, Stereo and Industrial Cameras</li>
+            </ul>
+          </div>
+          <div class="col-md-6">
+            <h4 class="text-uppercase">Systems Integration &amp; Validation</h4>
+            <ul class="list-unstyled">
+              <li><strong>Integration:</strong> Hardware/Software Integration, Commissioning, TCP/IP, Industrial Networking</li>
+              <li><strong>Validation:</strong> Functional Testing, Customer Acceptance Testing, Root-Cause Analysis</li>
+              <li><strong>Communication:</strong> Customer Training, Technical Documentation, Public Speaking</li>
             </ul>
           </div>
         </div>
@@ -375,15 +471,15 @@
             <h4 class="text-uppercase">Programming</h4>
             <ul class="list-unstyled">
               <li><strong>Languages:</strong> Python, C, C++, MATLAB</li>
-              <li><strong>Version Control:</strong> Git, GitHub, Docker</li>
+              <li><strong>Tools:</strong> Linux, Docker, Git, GitHub</li>
             </ul>
           </div>
           <div class="col-md-6">
-            <h4 class="text-uppercase">Additional Skills</h4>
+            <h4 class="text-uppercase">Mechatronics Engineering</h4>
             <ul class="list-unstyled">
-              
-              <li><strong>Data Analysis:</strong> Pandas, NumPy, Matplotlib</li>
-              <li><strong>Communication:</strong> Technical Writing, Public Speaking</li>
+              <li><strong>Mechanical Skills:</strong> CAD Design (SolidWorks, Onshape), Material Stress &amp; Strength Analysis</li>
+              <li><strong>Electrical Skills:</strong> Circuit Design, PCB Layout, Microcontrollers</li>
+              <li><strong>Manufacturing Skills:</strong> Laser Cutting, 3D Printing, CNC Machining, Soldering</li>
             </ul>
           </div>
         </div>
@@ -392,28 +488,28 @@
 
 
 
-    
-    
+
+
     <!-- contact -->
     <section class="bg-light" id="team">
       <div class="container">
         <div class="row">
             <div class="col-lg-12 max-auto mb-5">
-                <img class="mx-auto d-block rounded-circle" src="img\about\1705996062674.jpeg" alt="Avatar" width="300" height="300">
+                <img loading="lazy" class="mx-auto d-block rounded-circle" src="img/about/1705996062674.jpeg" alt="Avatar" width="300" height="300">
             </div>
           <div class="col-lg-12 text-center">
             <h2 class="section-heading text-uppercase">Contact me</h2>
-           
+
           </div>
         </div>
         <div class="row">
           <div class="col-lg-12">
-         
+
 
             <div class="team-member">
-              
+
               <h4>Rishabh Namdev</h4>
-              <p class="text-muted">Master of Science in Robotics Enginnering @ University of Michigan</p>
+              <p class="text-muted">Field Application Engineer @ Apera AI<br>M.S. Robotics Engineering, University of Michigan-Dearborn</p>
               <ul class="list-inline social-buttons">
                 <li class="list-inline-item">
                   <a href="https://github.com/Rishabh-Namdev">
@@ -426,27 +522,21 @@
                   </a>
                 </li>
                 <li class="list-inline-item">
-                  <a href="https://www.linkedin.com/in/rishabh-namdev-71b44a294/">
+                  <a href="https://www.linkedin.com/in/rishabh-namdev/">
                     <i class="fab fa-linkedin-in"></i>
                   </a>
                 </li>
               </ul>
             </div>
           </div>
-          </div>
-        </div>
-        <div class="row">
-          <div class="col-lg-8 mx-auto text-center">
-           
-          </div>
         </div>
       </div>
     </section>
 
 
-        
-        
-        
+
+
+
         <!-- Portfolio Modals -->
 
       <!-- Visually Impaired Navigation Assistance Modal -->
@@ -464,7 +554,7 @@
                             <div class="modal-body">
                                 <!-- Project Details Go Here -->
                                 <h2 class="text-uppercase">Visually Impaired Navigation Assistance</h2>
-                                
+
                                 <div class="tags">
                                   <span class="badge badge-pill badge-warning">Deep Learning</span>
                                   <span class="badge badge-pill badge-warning">Tensorflow</span>
@@ -473,13 +563,13 @@
                                   <span class="badge badge-pill badge-warning">LLM</span>
                                </div>
                                <p class="item-intro text-muted">Empowering visually impaired individuals through real-time scene description technology.</p>
-                                
+
                                 <!-- Brief Description -->
                                 <h3>Brief Description</h3>
                                 <p>This research introduces a transformative approach to empower visually impaired individuals in navigating their surroundings independently. Utilizing the innovative ExpansionNet v2 model, this system provides real-time, dynamic audio descriptions of scenes, significantly enhancing mobility both indoors and outdoors with an impressive 85% accuracy.</p>
 
                                 <!-- Image Example -->
-                                <img class="img-fluid d-block mx-auto" src="img\portfolio\Visually Impaired Navigation Assistance\example expansion net vs cnn.png" alt="Visually Impaired Navigation Assistance Example" />
+                                <img loading="lazy" class="img-fluid d-block mx-auto" src="img/portfolio/Visually Impaired Navigation Assistance/example expansion net vs cnn.png" alt="Visually Impaired Navigation Assistance Example" />
 
                                 <!-- Proposed Model -->
                                 <h3>Proposed CNN Model</h3>
@@ -493,23 +583,19 @@
                                 <h3>Detailed Description</h3>
                                 <p>Unlike conventional models, our approach leverages transformers and heterogeneous sequence processing, ensuring a nuanced understanding of complex scenes. By incorporating real-time video streams, it allows for immediate and accurate scene interpretation. This model demonstrates robust generalization even under less favorable conditions, using datasets like Microsoft COCO and nocaps.</p>
 
-                                <img class="img-fluid d-block mx-auto" src="img\portfolio\Visually Impaired Navigation Assistance\architechture.png" alt="Model Architecture: ExpansionNet v2 for Image Captioning" />
+                                <img loading="lazy" class="img-fluid d-block mx-auto" src="img/portfolio/Visually Impaired Navigation Assistance/architechture.png" alt="Model Architecture: ExpansionNet v2 for Image Captioning" />
                                 <p><em>Figure 1: Model Architecture: ExpansionNet v2 for Image Captioning</em></p>
 
-                                <img class="img-fluid d-block mx-auto" src="img\portfolio\Visually Impaired Navigation Assistance\image.png" alt="Training Process" />
+                                <img loading="lazy" class="img-fluid d-block mx-auto" src="img/portfolio/Visually Impaired Navigation Assistance/image.png" alt="Training Process" />
                                 <p><em>Figure 2: Stats</em></p>
 
                                 <!-- Demo Video -->
                                 <!-- <h3>Demo Video</h3>
-                                <iframe width="560" height="315" src="https://youtu.be/embed/5UDDeCgmxmE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe> -->
+                                <iframe loading="lazy" title="Project video" width="560" height="315" src="https://youtu.be/embed/5UDDeCgmxmE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe> -->
 
                                 <h3>Demo Video</h3>
-                                <iframe width="560" height="315" src="https://www.youtube.com/embed/5UDDeCgmxmE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                                <iframe loading="lazy" title="Project video" width="560" height="315" src="https://www.youtube.com/embed/5UDDeCgmxmE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-
-                                <!-- Link to Full Report -->
-                                <h3>Read Full Report</h3>
-                                <p>For more details, please refer to the full report: <a href="link_to_your_full_report" target="_blank">Visually Impaired Navigation Assistance: Towards a More Accessible World</a></p>
 
                                 <button class="btn btn-primary" data-dismiss="modal" type="button">
                                     <i class="fas fa-times"></i>
@@ -541,19 +627,19 @@
                                 <!-- Tags -->
                                 <div class="tags">
                                     <span class="badge badge-pill badge-warning">Deep Learning</span>
-                                    <span class="badge badge-pill badge-warning">Tensorflow</span>
+                                    <span class="badge badge-pill badge-warning">PyTorch</span>
                                     <span class="badge badge-pill badge-warning">Python</span>
                                     <span class="badge badge-pill badge-warning">Computer Vision</span>
                                     <span class="badge badge-pill badge-warning">MobileNet</span>
                                 </div>
                                 <p class="item-intro text-muted">Enhancing off-road navigation for autonomous vehicles using semantic segmentation.</p>
-                                
+
                                 <!-- Brief Description -->
                                 <h3>Brief Description</h3>
                                 <p>This project addresses the challenges of off-road navigation by employing semantic segmentation using Deep Learning to discern and navigate off-road terrains for autonomous and semi-autonomous vehicles. Utilizing the DeepLabv3 architecture with a MobileNetV3 backbone, our model segments off-road scenes into navigable paths, obstacles, and non-traversable areas, enhancing the vehicle's situational awareness and decision-making capabilities.</p>
 
                                 <!-- Image Example -->
-                                <img class="img-fluid d-block mx-auto" src="img\portfolio\sementic segma=entation for off-road vehucle\example.png" alt="Semantic Segmentation for Off-Road Vehicles Example" />
+                                <img loading="lazy" class="img-fluid d-block mx-auto" src="img/portfolio/sementic segma=entation for off-road vehucle/example.png" alt="Semantic Segmentation for Off-Road Vehicles Example" />
 
                                 <!-- Technologies Used -->
                                 <h3>Technologies Used</h3>
@@ -573,19 +659,21 @@
                                 <h3>Detailed Description</h3>
                                 <p>Our project employed DeepLabv3, a cutting-edge semantic segmentation architecture that extends CNN capabilities through spatial pyramid pooling. This allows the model to capture complex structures within images at multiple scales. MobileNetV3, our chosen backbone, balances computational efficiency and performance, making it ideal for real-time applications.</p>
 
-                                <img class="img-fluid d-block mx-auto" src="img\portfolio\sementic segma=entation for off-road vehucle\architechture.png" alt="Model Architecture" />
+                                <img loading="lazy" class="img-fluid d-block mx-auto" src="img/portfolio/sementic segma=entation for off-road vehucle/architechture.png" alt="Model Architecture" />
                                 <p><em>Figure 1: Model Architecture</em></p>
 
-                                <img class="img-fluid d-block mx-auto" src="img\portfolio\sementic segma=entation for off-road vehucle\training.png" alt="Training Process" />
+                                <img loading="lazy" class="img-fluid d-block mx-auto" src="img/portfolio/sementic segma=entation for off-road vehucle/training.png" alt="Training Process" />
                                 <p><em>Figure 2: Training Process</em></p>
 
                                 <!-- Demo Video -->
                                 <h3>Demo Video</h3>
-                                <iframe width="560" height="315" src="https://www.youtube.com/embed/EmA6A0_CJuc" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                                <iframe loading="lazy" title="Project video" width="560" height="315" src="https://www.youtube.com/embed/EmA6A0_CJuc" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
                                 <!-- Link to Full Report -->
                                 <h3>Read Full Report</h3>
                                 <p>For more details, please refer to the full report: <a href="https://drive.google.com/file/d/1dKpFYaTfyYPqSCnkNshSCJow-VXh0zrG/view?usp=drive_link" target="_blank">Semantic Segmentation for Off-Road Vehicles</a></p>
+
+                                <p class="github-link"><a class="btn btn-primary" href="https://github.com/Rishabh-Namdev/Semantic-Segmentation--for-Off-Road-Vehicles" target="_blank" rel="noopener"><i class="fab fa-github"></i> View Code on GitHub</a></p>
 
                                 <button class="btn btn-primary" data-dismiss="modal" type="button">
                                     <i class="fas fa-times"></i>
@@ -619,19 +707,19 @@
                                 <!-- Tags -->
                                 <div class="tags">
                                     <span class="badge badge-pill badge-warning">Deep Learning</span>
-                                    <span class="badge badge-pill badge-warning">Tensorflow</span>
+                                    <span class="badge badge-pill badge-warning">PyTorch</span>
                                     <span class="badge badge-pill badge-warning">Python</span>
                                     <span class="badge badge-pill badge-warning">Computer Vision</span>
                                     <span class="badge badge-pill badge-warning">MobileNet</span>
                                 </div>
                                 <p class="item-intro text-muted">Developing a deep learning-based approach for human pose estimation using the COCO dataset.</p>
-                                
+
                                 <!-- Brief Description -->
                                 <h3>Brief Description</h3>
                                 <p>This project focuses on developing a deep learning-based approach for human pose estimation using the popular COCO dataset. Leveraging the advanced capabilities of convolutional neural networks (CNNs), the project implements a pose estimation model that accurately identifies and tracks human body keypoints in images. The core of the project is built around a tailored architecture based on the PoseEstimationWithMobileNet model, known for its efficiency and accuracy in processing images for keypoint detection. The project's outcome demonstrates the model's proficiency in detecting human poses with high accuracy. The results are quantified using standard metrics and visually represented to show the model's effectiveness. This report encapsulates the journey from conceptualization to implementation, offering insights into the challenges faced and the innovative solutions adopted. The project sets a foundation for future enhancements in real-time applications and more complex pose estimation challenges.</p>
 
                                 <!-- Image Example -->
-                                <img class="img-fluid d-block mx-auto" src="img\portfolio\body pose estimation\example.png" alt="Body Pose Estimation Example" />
+                                <img loading="lazy" class="img-fluid d-block mx-auto" src="img/portfolio/body pose estimation/example.png" alt="Body Pose Estimation Example" />
 
                                 <!-- Technologies Used -->
                                 <h3>Technologies Used</h3>
@@ -645,34 +733,34 @@
 
                                 <!-- Contribution -->
                                 <h3>My Contribution</h3>
-                                <p>As a key member of the project team, my responsibilities included data loading and preprocessing, as well as adapting the PoseEstimationWithMobileNet architecture to our specific requirements. I ensured the seamless integration of the dataset into our model and optimized the architecture to balance computational efficiency with high accuracy. My efforts were pivotal in achieving high-accuracy pose estimation performance, making the system suitable for real-time applications.</p>
+                                <p>This was a solo project. Starting from the Lightweight OpenPose model (Daniil Osokin), I adapted the PoseEstimationWithMobileNet architecture, handled data loading and preprocessing for COCO keypoints, and tuned the network to balance speed and accuracy for real-time use. I also exported the model to ONNX and OpenVINO for fast CPU inference.</p>
 
                                 <!-- Detailed Description with Photos -->
                                 <h3>Detailed Description</h3>
                                 <p>This was my solo project, given by my professor to improve and optimize a preexisting 2017 model. I increased the depthwise separable and refinement layers to enhance keypoint detection and localization. However, the model initially suffered from overfitting. To address this, I implemented the ADAM optimizer and L2 loss regularization, which significantly improved the model's performance. Initially running at 30 fps, my optimizations increased the model's frame rate to 49 fps.</p>
 
-                                <img class="img-fluid d-block mx-auto" src="img\portfolio\body pose estimation\architechture.png" alt="Model Architecture" />
+                                <img loading="lazy" class="img-fluid d-block mx-auto" src="img/portfolio/body pose estimation/architechture.png" alt="Model Architecture" />
                                 <p><em>Figure 1: Model Architecture: Open Pose</em></p>
 
-                                <!-- <img class="img-fluid d-block mx-auto" src="img/portfolio/body_pose_estimation_3.jpg" alt="Training Process" />
+                                <!-- <img loading="lazy" class="img-fluid d-block mx-auto" src="img/portfolio/body_pose_estimation_3.jpg" alt="Training Process" />
                                 <p><em>Figure 2: Training Process</em></p> -->
 
                                 <!-- Demo Video -->
                                 <h3>Demo Videos</h3>
                                 <div class="row">
                                     <div class="col-md-4">
-                                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/0FMf3zcR9Dg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                                        <iframe loading="lazy" title="Project video" width="100%" height="200" src="https://www.youtube.com/embed/0FMf3zcR9Dg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                                     </div>
                                     <div class="col-md-4">
-                                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/3DEajb-X19k" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                                        <iframe loading="lazy" title="Project video" width="100%" height="200" src="https://www.youtube.com/embed/3DEajb-X19k" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                                     </div>
                                     <div class="col-md-4">
-                                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/tXY6QN4JZ5o" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                                        <iframe loading="lazy" title="Project video" width="100%" height="200" src="https://www.youtube.com/embed/tXY6QN4JZ5o" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                                     </div>
                                 </div>
-                                <!-- Link to Full Report -->
-                                <h3>Read Full Report</h3>
-                                <p>For more details, please refer to the full report: <a href="link_to_your_full_report" target="_blank">Body Pose Estimation using Deep Learning</a></p>
+                                <!-- Code -->
+                                <h3>Code</h3>
+                                <p class="github-link"><a class="btn btn-primary" href="https://github.com/Rishabh-Namdev/Human_Pose_Estimation_Using_Deep_learning" target="_blank" rel="noopener"><i class="fab fa-github"></i> View Code on GitHub</a></p>
 
                                 <button class="btn btn-primary" data-dismiss="modal" type="button">
                                     <i class="fas fa-times"></i>
@@ -718,7 +806,7 @@
                                 <p>Obstacle detection and recognition are critical tasks in robotics and automation, ensuring safe and efficient operation across various industries. In this project, we propose the development of an integrated obstacle detection and recognition system using a customized Obstacle Detection pipeline. The system utilizes advanced algorithms, such as YOLO (You Only Look Once), to detect and identify obstacles in real-time within indoor environments. By combining custom obstacle detection and recognition techniques, the mobile robot will be able to not only detect obstacles but also accurately classify and recognize them. The project aims to leverage computer vision and the creation of a custom dataset to enhance the robot’s perception capabilities, enabling it to navigate complex environments effectively and avoid potential hazards.</p>
 
                                 <!-- Image Example -->
-                                <img class="img-fluid d-block mx-auto" src="img\portfolio\Adaptive\123.png" alt="Obstacle Detection Example" />
+                                <img loading="lazy" class="img-fluid d-block mx-auto" src="img/portfolio/Adaptive/123.png" alt="Obstacle Detection Example" />
 
                                 <!-- Technologies Used -->
                                 <h3>Technologies Used</h3>
@@ -738,20 +826,22 @@
                                 <h3>Detailed Description</h3>
                                 <p>The hardware implementation involves a differential drive system allowing the robot to navigate and control its motion by independently controlling the speed and direction of its two wheels. The robot consists of a chassis, four motorized wheels, a Raspberry Pi for running the obstacle avoidance algorithm, an onboard microcontroller for IMU data, and various sensors for perception and environment interaction. The control loop and experimental results demonstrate the successful implementation of the differential drive system, with the robot accurately following predefined paths and achieving consistent odometry estimation.</p>
 
-                                <img class="img-fluid d-block mx-auto" src="img\portfolio\Adaptive\image.png" alt="Robot Design" />
+                                <img loading="lazy" class="img-fluid d-block mx-auto" src="img/portfolio/Adaptive/image.png" alt="Robot Design" />
                                 <p><em>Figure 1: Robot Design</em></p>
 
-                                <!-- <img class="img-fluid d-block mx-auto" src="img/portfolio/warehouse_robot_3.jpg" alt="Control Loop" />
+                                <!-- <img loading="lazy" class="img-fluid d-block mx-auto" src="img/portfolio/warehouse_robot_3.jpg" alt="Control Loop" />
                                 <p><em>Figure 2: Control Loop</em></p> -->
 
                                 <!-- Demo Videos -->
                                 <h3>Demo Video</h3>
-                                <iframe width="560" height="315" src="https://www.youtube.com/embed/Fbmvh2RHV_U" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                                <iframe loading="lazy" title="Project video" width="560" height="315" src="https://www.youtube.com/embed/Fbmvh2RHV_U" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 
                                 <!-- Link to Full Report -->
                                 <h3>Read Full Report</h3>
                                 <p>For more details, please refer to the full report: <a href="https://drive.google.com/file/d/1TGJPLtSz6UVgddRyB8xiLwSJV3QjoHHi/view?usp=drive_link" target="_blank">Adaptive Robotic System for Warehouse Floor Obstacle Identification</a></p>
+
+                                <p class="github-link"><a class="btn btn-primary" href="https://github.com/Rishabh-Namdev/Adaptive-Robotic-System-for-Warehouse-Floor-Obstacle-Identification" target="_blank" rel="noopener"><i class="fab fa-github"></i> View Code on GitHub</a></p>
 
                                 <button class="btn btn-primary" data-dismiss="modal" type="button">
                                     <i class="fas fa-times"></i>
@@ -796,7 +886,7 @@
                                 <p>Motion planning is crucial for enabling robotics and autonomous systems to navigate complex environments. The Rapidly Exploring Random Trees (RRT) algorithm has proven to be effective in finding feasible paths but suffers from slow convergence in large configuration spaces or when start and goal configurations are distant. In this project, we propose an optimized version of Double Tree RRT* algorithm, an extension of RRT* that incorporates a bidirectional double-tree approach to enhance efficiency. The Double Tree RRT* algorithm maintains two separate trees, a forward tree growing from the start configuration and a backward tree growing from the goal configuration. These trees simultaneously explore the configuration space using random sampling and extension operations.</p>
 
                                 <!-- Image Example -->
-                                <img class="img-fluid d-block mx-auto" src="img\portfolio\Path Master Buttler RRT Lidar Integration\image.png" alt="Double Tree RRT* Example" />
+                                <img loading="lazy" class="img-fluid d-block mx-auto" src="img/portfolio/Path Master Buttler RRT Lidar Integration/image.png" alt="Double Tree RRT* Example" />
 
                                 <!-- Technologies Used -->
                                 <h3>Technologies Used</h3>
@@ -817,16 +907,16 @@
                                 <h3>Detailed Description</h3>
                                 <p>The Double Tree RRT* algorithm uses varying edge lengths in each iteration, confining the number of maximum samples to be explored until the trees connect. This approach is achieved by applying control inputs to both trees arising from the start and goal nodes. The bidirectional exploration of the nodes from x_init and x_goal enhances the search efficiency, leading to faster convergence towards an optimal solution. The integration with SLAM using LIDAR data provides accurate map information, further improving the algorithm's performance in real-time scenarios.</p>
 
-                                <!-- <img class="img-fluid d-block mx-auto" src="img\portfolio\Path Master Buttler RRT Lidar Integration\123.png" alt="SLAM Mapping" />
+                                <!-- <img loading="lazy" class="img-fluid d-block mx-auto" src="img/portfolio/Path Master Buttler RRT Lidar Integration/123.png" alt="SLAM Mapping" />
                                 <p><em>Figure 1: SLAM Mapping</em></p> -->
 
-                                <img class="img-fluid d-block mx-auto" src="img\portfolio\Path Master Buttler RRT Lidar Integration\Screenshot 2024-06-05 014916.png" alt="Path Planning" />
+                                <img loading="lazy" class="img-fluid d-block mx-auto" src="img/portfolio/Path Master Buttler RRT Lidar Integration/Screenshot 2024-06-05 014916.png" alt="Path Planning" />
                                 <p><em>Figure 2: Path Planning</em></p>
 
-                                
+
                                 <!-- Demo Videos -->
                                 <h3>Demo Video</h3>
-                                <iframe width="560" height="315" src="https://www.youtube.com/embed/y0VZ-XCyNpM" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                                <iframe loading="lazy" title="Project video" width="560" height="315" src="https://www.youtube.com/embed/y0VZ-XCyNpM" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
                                 <!-- Link to Full Report -->
                                 <h3>Read Full Report</h3>
@@ -844,9 +934,69 @@
         </div>
       </div>
 
+      <!-- AI-Powered Employee Monitoring System Modal -->
+      <div class="portfolio-modal modal fade" id="employeeMonitoring" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="close-modal" data-dismiss="modal">
+                    <div class="lr">
+                        <div class="rl"></div>
+                    </div>
+                </div>
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-8 mx-auto">
+                            <div class="modal-body">
+                                <!-- Project Details Go Here -->
+                                <h2 class="text-uppercase">AI-Powered Employee Monitoring System</h2>
+                                <!-- Tags -->
+                                <div class="tags">
+                                    <span class="badge badge-pill badge-warning">YOLOv8</span>
+                                    <span class="badge badge-pill badge-warning">Pose Estimation</span>
+                                    <span class="badge badge-pill badge-warning">Python</span>
+                                    <span class="badge badge-pill badge-warning">Computer Vision</span>
+                                    <span class="badge badge-pill badge-warning">Streamlit</span>
+                                </div>
+                                <p class="item-intro text-muted">Computer-vision analytics for industrial workspaces: worker activity and machine utilization from a camera feed.</p>
+
+                                <!-- Brief Description -->
+                                <h3>Brief Description</h3>
+                                <p>From a camera feed or recorded video, the system detects people with YOLOv8, estimates their pose with YOLOv8-Pose and classifies each person as Working, Idle or Sitting. It tracks when people enter and leave machine zones, computes machine utilization, and presents everything in an interactive Streamlit dashboard.</p>
+
+                                <img class="img-fluid d-block mx-auto" src="img/portfolio/employee-monitoring.svg" alt="A worker detected inside a machine zone and labelled Working" loading="lazy" />
+
+                                <!-- Technologies Used -->
+                                <h3>Technologies Used</h3>
+                                <ul>
+                                    <li><strong>YOLOv8 and YOLOv8-Pose:</strong> For person detection and 17-keypoint pose estimation.</li>
+                                    <li><strong>Rule-based activity classifier:</strong> Posture and arm/body movement over recent frames decide Working, Idle or Sitting.</li>
+                                    <li><strong>Machine zones:</strong> Polygon zones drawn with an interactive mapping tool, with entry and exit events per person.</li>
+                                    <li><strong>Python, OpenCV, Pandas, Streamlit and Plotly:</strong> For the pipeline, logging and the analytics dashboard.</li>
+                                </ul>
+
+                                <!-- Detailed Description -->
+                                <h3>Detailed Description</h3>
+                                <p>Each machine is defined as a polygon on the camera image. When a person's position falls inside a zone, a session opens; when they leave, it closes. Sessions are logged with their dominant activity, and per-machine usage time, idle time and utilization percentage are written to CSV and JSON reports. The dashboard shows overview KPIs, detailed analysis, a data explorer, zone heatmaps and the annotated video. All processing runs locally.</p>
+
+                                <!-- Code -->
+                                <h3>Code</h3>
+                                <p class="github-link"><a class="btn btn-primary" href="https://github.com/Rishabh-Namdev/Employee-monitoring-system" target="_blank" rel="noopener"><i class="fab fa-github"></i> View Code on GitHub</a></p>
+
+                                <button class="btn btn-primary" data-dismiss="modal" type="button">
+                                    <i class="fas fa-times"></i>
+                                    Close Project
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </div>
 
 
-   
+
+
 
     <!-- Bootstrap core JavaScript -->
     <script src="vendor/jquery/jquery.min.js"></script>
