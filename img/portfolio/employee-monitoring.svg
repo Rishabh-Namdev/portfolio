@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="A worker detected inside a machine zone and labelled Working">
+  <rect width="640" height="400" fill="#212529"/>
+  <g stroke="#3a4148" stroke-width="1.5">
+    <path d="M0 300 L640 255"/><path d="M0 365 L640 320"/><path d="M110 400 L235 0"/><path d="M440 400 L370 0"/>
+  </g>
+  <polygon points="245,110 525,92 570,280 222,305" fill="rgba(254,209,54,0.10)" stroke="#fed136" stroke-width="3" stroke-dasharray="10 7"/>
+  <text x="240" y="292" font-family="Montserrat, Arial, sans-serif" font-size="19" font-weight="700" fill="#fed136">Machine 1</text>
+  <rect x="356" y="128" width="96" height="200" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <rect x="353" y="102" width="110" height="26" fill="#ffffff"/>
+  <text x="361" y="121" font-family="Montserrat, Arial, sans-serif" font-size="16" font-weight="700" fill="#212529">Working</text>
+  <g fill="#fed136"><circle cx="404" cy="158" r="6"/><circle cx="404" cy="190" r="6"/><circle cx="378" cy="222" r="6"/><circle cx="433" cy="218" r="6"/><circle cx="393" cy="258" r="6"/><circle cx="416" cy="258" r="6"/><circle cx="389" cy="318" r="6"/><circle cx="420" cy="318" r="6"/></g>
+  <g stroke="#fed136" stroke-width="3" fill="none" stroke-linecap="round"><path d="M404 158 L404 190 L378 222"/><path d="M404 190 L433 218"/><path d="M404 190 L393 258 L389 318"/><path d="M404 190 L416 258 L420 318"/></g>
+</svg>
